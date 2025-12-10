@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(closeup-business-woman-hand-typing-laptop-keyboard.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+fieldset{
+    width: 25rem;
+    height: 18rem;
+    margin-left: 29rem;
+    margin-top: 10rem;
+    background-color: hsla(0, 0%, 100%, 0.082);
+    box-shadow: 0.1px 0.1px 8px black;
+}
+h1{
+    font-size: 2.2rem;
+    text-align: center;
+    text-shadow: 1px 1px 2px black;
+    margin-top: 1rem;
+    color: green;
+}
+input{
+    width: 20rem;
+    height: 2rem;
+    margin-left: 2rem;
+    margin-top: 1rem;
+}
+button{
+    width: 7rem;
+    height: 1.9rem;
+    margin-left: 9rem;
+    background-color: green;
+    border-color: green;
+    border-radius: 0.3rem;
+}
+button:hover{
+    transform: scale(1.1);
+    box-shadow: 1px 1px 6px black;
+    transition: 0.2s ease;
+}
+input:hover{
+    box-shadow: 1px 1px 5px black;
+}
+
+
+.suss{
+    width: 400px;
+    height: 200px;
+    margin-left: -1.1rem;
+    background-color: #fff;
+    border-radius: 6px;
+    position: absolute;
+    top: 0%;
+    left: 50%;
+    transform: translate(-50%,-50%) scale(0.1);
+    text-align: center;
+    padding: 40px 30px 30px 30px;
+    color: #333;
+    visibility: hidden;
+    transition: transform 0.4s, top 0.4s;
+}
+.opensuss{
+    visibility: visible;
+    top: 50%;
+    transform: translate(-50%,-50%) scale(1);
+}
+.suss img{
+    width: 100px;
+    margin-top: -90px;
+    box-shadow: 0 0 0 black;
+}
+.suss button{
+    margin-left:0.5rem;
+    margin-top: 2rem;
+}

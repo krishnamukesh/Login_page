@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="i.login.css">
+</head>
+<body>
+    <fieldset>
+        <h1>Login</h1><br>
+        <input type="E-mail" id="email" placeholder="E-mail" required><br><br>
+        <input type="password" id="password" placeholder="password" required><br><br>
+        <button onclick="opensuss()">Login</button>
+    </fieldset>
+    <div class="suss" id="suss">
+        <img src="check-mark_12503621.png" alt="image" width="80">
+        <h3>Thank You</h3>
+        <p>Your details has been sucessfully submitted. Thanks</p>
+        <button type="button" onclick="closesuss()">OK</button>
+    </div>
+    <script>
+        let suss = document.getElementById("suss");
+        function opensuss(){
+            suss.classList.add("opensuss")
+        }
+        function closesuss(){
+            suss.classList.remove("opensuss")
+        }
+    </script>
+
+
+</body>
+</html>
